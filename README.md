@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-11-30 06:21 | [巴航天员：中巴友谊比外太空更广阔](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713745767814988326&enter_from=inspiration)<br>[航天员在轨一年身体要过多少关](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713583066358563355&enter_from=inspiration) | 29 | [查看](data/2026-11-30.md) |
 | 2026-11-30 06:00 | [巴航天员：中巴友谊比外太空更广阔](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713745767814988326&enter_from=inspiration)<br>[航天员在轨一年身体要过多少关](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713583066358563355&enter_from=inspiration) | 27 | [查看](data/2026-11-30.md) |
 | 2026-11-30 04:21 | [巴航天员：中巴友谊比外太空更广阔](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713745767814988326&enter_from=inspiration)<br>[航天员在轨一年身体要过多少关](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713583066358563355&enter_from=inspiration) | 28 | [查看](data/2026-11-30.md) |
 | 2026-11-30 04:00 | [巴航天员：中巴友谊比外太空更广阔](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713745767814988326&enter_from=inspiration)<br>[航天员在轨一年身体要过多少关](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7713583066358563355&enter_from=inspiration) | 27 | [查看](data/2026-11-30.md) |
