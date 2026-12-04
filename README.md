@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-04 06:00 | [种粮大户：种地不相信科技不行](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714978535779058202&enter_from=inspiration)<br>[攻击-12无人机亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714903724321440283&enter_from=inspiration) | 31 | [查看](data/2026-12-04.md) |
 | 2026-12-04 04:45 | [种粮大户：种地不相信科技不行](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714978535779058202&enter_from=inspiration)<br>[攻击-12无人机亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714903724321440283&enter_from=inspiration) | 33 | [查看](data/2026-12-04.md) |
 | 2026-12-04 04:00 | [种粮大户：种地不相信科技不行](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714978535779058202&enter_from=inspiration)<br>[攻击-12无人机亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714903724321440283&enter_from=inspiration) | 30 | [查看](data/2026-12-04.md) |
 | 2026-12-04 02:45 | [全面推行中小学教师交流轮岗](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714671602336317482&enter_from=inspiration)<br>[种粮大户：种地不相信科技不行](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714978535779058202&enter_from=inspiration)<br>[攻击-12无人机亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7714903724321440283&enter_from=inspiration) | 33 | [查看](data/2026-12-04.md) |
