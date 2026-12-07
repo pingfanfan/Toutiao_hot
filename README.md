@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-07 13:01 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration)<br>[AI基建烧钱潮遇阻](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716521108828065299&enter_from=inspiration)<br>[宿管阿姨7年为学生补衣2万余件](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716517591862919707&enter_from=inspiration) | 34 | [查看](data/2026-12-07.md) |
 | 2026-12-07 12:00 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration)<br>[AI基建烧钱潮遇阻](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716521108828065299&enter_from=inspiration)<br>[宿管阿姨7年为学生补衣2万余件](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716517591862919707&enter_from=inspiration) | 32 | [查看](data/2026-12-07.md) |
 | 2026-12-07 11:01 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration)<br>[新型小型化SAR卫星亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716473891367240242&enter_from=inspiration) | 28 | [查看](data/2026-12-07.md) |
 | 2026-12-07 10:00 | [新型小型化SAR卫星亮相中国航展](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716473891367240242&enter_from=inspiration) | 25 | [查看](data/2026-12-07.md) |
