@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-08 05:05 | [AI基建烧钱潮遇阻](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716521108828065299&enter_from=inspiration)<br>[人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration) | 42 | [查看](data/2026-12-08.md) |
 | 2026-12-08 04:00 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration) | 40 | [查看](data/2026-12-08.md) |
 | 2026-12-08 03:04 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration) | 42 | [查看](data/2026-12-08.md) |
 | 2026-12-08 02:00 | [人形机器人能不能上战场](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716496347175587364&enter_from=inspiration)<br>[AI基建烧钱潮遇阻](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7716521108828065299&enter_from=inspiration) | 43 | [查看](data/2026-12-08.md) |
