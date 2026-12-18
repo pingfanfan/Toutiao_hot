@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-18 17:57 | [俄乌上演首场AI算力战争](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7720556187460046378&enter_from=inspiration) | 22 | [查看](data/2026-12-18.md) |
 | 2026-12-18 16:00 | [俄乌上演首场AI算力战争](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7720556187460046378&enter_from=inspiration) | 22 | [查看](data/2026-12-18.md) |
 | 2026-12-18 15:56 | [俄乌上演首场AI算力战争](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7720556187460046378&enter_from=inspiration) | 21 | [查看](data/2026-12-18.md) |
 | 2026-12-18 14:00 | [俄乌上演首场AI算力战争](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7720556187460046378&enter_from=inspiration) | 21 | [查看](data/2026-12-18.md) |
