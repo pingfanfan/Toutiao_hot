@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-23 10:19 | [特朗普或否决输华芯片法案？中方回应](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722401242903249458&enter_from=inspiration)<br>[Claude被曝对中文降智](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722417332559040036&enter_from=inspiration)<br>[邵永灵：美国再升级对华芯片封锁](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722083741559950857&enter_from=inspiration) | 16 | [查看](data/2026-12-23.md) |
 | 2026-12-23 10:00 | [特朗普或否决输华芯片法案？中方回应](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722401242903249458&enter_from=inspiration)<br>[Claude被曝对中文降智](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722417332559040036&enter_from=inspiration)<br>[邵永灵：美国再升级对华芯片封锁](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722083741559950857&enter_from=inspiration) | 14 | [查看](data/2026-12-23.md) |
 | 2026-12-23 08:18 | [邵永灵：美国再升级对华芯片封锁](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722083741559950857&enter_from=inspiration) | 11 | [查看](data/2026-12-23.md) |
 | 2026-12-23 08:00 | [邵永灵：美国再升级对华芯片封锁](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7722083741559950857&enter_from=inspiration) | 11 | [查看](data/2026-12-23.md) |
