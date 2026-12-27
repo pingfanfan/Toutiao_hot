@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-27 10:00 | [中国AI短剧吸引众多越南观众](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723556156861857830&enter_from=inspiration) | 19 | [查看](data/2026-12-27.md) |
 | 2026-12-27 08:21 | [中国AI短剧吸引众多越南观众](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723556156861857830&enter_from=inspiration)<br>[中方敦促美方停止将科技问题政治化](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723145156991631899&enter_from=inspiration) | 19 | [查看](data/2026-12-27.md) |
 | 2026-12-27 08:00 | [中方敦促美方停止将科技问题政治化](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723145156991631899&enter_from=inspiration)<br>[中国AI短剧吸引众多越南观众](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723556156861857830&enter_from=inspiration) | 19 | [查看](data/2026-12-27.md) |
 | 2026-12-27 06:21 | [无人机时代战争为何越来越难打](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723383337221373993&enter_from=inspiration)<br>[中方敦促美方停止将科技问题政治化](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723145156991631899&enter_from=inspiration) | 21 | [查看](data/2026-12-27.md) |
