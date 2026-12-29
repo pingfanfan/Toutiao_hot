@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-29 10:00 | [伊朗为何把AI数据中心列为打击目标](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724529915990642239&enter_from=inspiration)<br>[智元发布超拟人机器人NORA](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7723953523084460086&enter_from=inspiration)<br>[以军宣布设立“机器人”军种](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724408203711906331&enter_from=inspiration) | 24 | [查看](data/2026-12-29.md) |
 | 2026-12-29 08:30 | [伊朗为何把AI数据中心列为打击目标](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724529915990642239&enter_from=inspiration) | 26 | [查看](data/2026-12-29.md) |
 | 2026-12-29 08:00 | [伊朗为何把AI数据中心列为打击目标](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724529915990642239&enter_from=inspiration) | 24 | [查看](data/2026-12-29.md) |
 | 2026-12-29 06:30 | （无） | 16 | [查看](data/2026-12-29.md) |
