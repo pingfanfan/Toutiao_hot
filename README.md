@@ -4,6 +4,7 @@
 
 | 时间 | 科技/AI/教育话题 | 总话题数 | 详情 |
 |------|-----------------|---------|------|
+| 2026-12-29 04:00 | [以军宣布设立“机器人”军种](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724408203711906331&enter_from=inspiration) | 7 | [查看](data/2026-12-29.md) |
 | 2026-12-29 02:29 | （无） | 5 | [查看](data/2026-12-29.md) |
 | 2026-12-29 02:00 | [以军宣布设立“机器人”军种](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724408203711906331&enter_from=inspiration) | 6 | [查看](data/2026-12-29.md) |
 | 2026-12-29 00:29 | [以军宣布设立“机器人”军种](https://mp.toutiao.com/profile_v4/graphic/publish?hot_selection_id=7724408203711906331&enter_from=inspiration) | 8 | [查看](data/2026-12-29.md) |
